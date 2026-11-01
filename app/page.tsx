@@ -19,7 +19,7 @@ const projects = [
     {
         number: "01",
         title: "Ryzera POS",
-        image: "/projects/ryzera-pos.png",
+        image: "/Projects/ryzera-pos.png",
         category: "Software Development",
         description:
             "Contributed to the POS Billing and Returns module of a point-of-sale and inventory management system as part of a university software development project.",
@@ -30,7 +30,7 @@ const projects = [
     {
         number: "02",
         title: "MoraBlog",
-        image: "/projects/morablog.jpg",
+        image: "/Projects/morablog.jpg",
         category: "Web Development",
         description:
             "A web-based blog application with user authentication and post management features, allowing users to create, edit and delete blog posts.",
@@ -41,7 +41,7 @@ const projects = [
     {
         number: "03",
         title: "SealMaster",
-        image: "/projects/sealmaster.jpg",
+        image: "/Projects/sealmaster.jpg",
         category: "Microcontroller Project",
         description:
             "A university team project focused on automating paper sealing using a touchscreen, microcontroller, sensor and actuator.",
