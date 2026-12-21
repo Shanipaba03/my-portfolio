@@ -29,6 +29,17 @@ const projects = [
     },
     {
         number: "02",
+        title: "Spice Production & Business Management System",
+        image: "/Projects/spice-system.png",
+        category: "Software Development",
+        description:
+            "An ongoing individual academic project proposing a web-based system to streamline a small-scale spice production business, covering orders, inventory, production, packaging, payments and deliveries, with demand forecasting and profitability analytics.",
+        skills: ["Next.js", "NestJS", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma"],
+        github: "https://github.com/Shanipaba03/Spice-production-business-management-system",
+        demo: "",
+    },
+    {
+        number: "03",
         title: "MoraBlog",
         image: "/Projects/morablog.jpg",
         category: "Web Development",
@@ -39,7 +50,7 @@ const projects = [
         demo: "https://morablog.infinityfree.me",
     },
     {
-        number: "03",
+        number: "04",
         title: "SealMaster",
         image: "/Projects/sealmaster.jpg",
         category: "Microcontroller Project",
@@ -82,7 +93,7 @@ export default function Home() {
                             <a href="#projects" className="inline-flex items-center gap-3 rounded-xl bg-emerald-400 px-6 py-3.5 font-semibold text-black transition hover:-translate-y-1 hover:bg-emerald-300">
                                 View My Projects <span aria-hidden="true">↗</span>
                             </a>
-                            <a href="/se-cv.pdf" download="Software-Engineering-CV.pdf" className="inline-flex items-center gap-3 rounded-xl border border-emerald-800 px-6 py-3.5 font-semibold text-white transition hover:-translate-y-1 hover:border-emerald-400 hover:text-emerald-300">
+                            <a href="/Apna_Shanipaba_CV.pdf" download="Software-Engineering-CV.pdf" className="inline-flex items-center gap-3 rounded-xl border border-emerald-800 px-6 py-3.5 font-semibold text-white transition hover:-translate-y-1 hover:border-emerald-400 hover:text-emerald-300">
                                 Download My CV <span aria-hidden="true">↓</span>
                             </a>
                         </div>
@@ -178,11 +189,11 @@ export default function Home() {
                     <p className="text-sm font-semibold uppercase tracking-widest text-emerald-400">What I&apos;ve Worked On</p>
                     <h2 className="mt-3 text-3xl font-bold md:text-4xl">Featured Projects</h2>
                     <p className="mt-4 max-w-2xl leading-7 text-gray-400">A selection of university and personal projects that demonstrate my technical knowledge and problem-solving skills.</p>
-                    <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <div className="mt-10 grid gap-6 md:grid-cols-2">
                         {projects.map((project) => (
                             <article key={project.number} className="group flex flex-col rounded-2xl border border-emerald-900/60 bg-[#050907] p-6 transition duration-300 hover:-translate-y-2 hover:border-emerald-500">
                                 <div className="relative mb-5 h-48 overflow-hidden rounded-xl border border-emerald-900/50 bg-[#10281a]">
-                                    <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition duration-500 group-hover:scale-105" />
+                                    <Image src={project.image} alt={`${project.title} project preview`} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition duration-500 group-hover:scale-105" />
                                     <div className="absolute left-3 top-3 rounded-lg border border-emerald-500/30 bg-black/75 px-3 py-1.5 text-sm font-bold text-emerald-400 backdrop-blur-sm">{project.number}</div>
                                 </div>
                                 <p className="text-xs font-medium uppercase tracking-wider text-emerald-300">{project.category}</p>
@@ -520,7 +531,7 @@ export default function Home() {
                             <div><span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-400/10 px-3 py-1.5 text-xs font-medium text-emerald-300"><span className="h-2 w-2 rounded-full bg-emerald-400" />Open to Learning &amp; Opportunities</span><h3 className="mt-6 text-2xl font-bold leading-snug sm:text-3xl">Let&apos;s build something meaningful.</h3><p className="mt-4 max-w-lg text-sm leading-7 text-gray-400 sm:text-base">I&apos;m looking forward to learning from industry professionals, collaborating with teams, and contributing to projects that solve real-world problems through technology and business understanding.</p></div>
                             <div className="mt-8 flex flex-wrap gap-3">
                                 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=apnashanipaba17@gmail.com&su=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg bg-emerald-400 px-5 py-3 text-sm font-semibold text-black transition hover:-translate-y-0.5 hover:bg-emerald-300">Email Me <span>✉</span></a>
-                                <a href="/se-cv.pdf" download="Apna-Shanipaba-CV.pdf" className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/50 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:border-emerald-400 hover:bg-emerald-400/10">Download My CV</a>
+                                <a href="/Apna_Shanipaba_CV.pdf" download="Apna-Shanipaba-CV.pdf" className="inline-flex items-center gap-2 rounded-lg border border-emerald-500/50 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:border-emerald-400 hover:bg-emerald-400/10">Download My CV</a>
                             </div>
                             <p className="mt-8 border-t border-white/10 pt-4 text-xs text-gray-500">University of Moratuwa · Information Technology and Management</p>
                         </div>
